@@ -11,9 +11,7 @@ It follows Gebru et al. (2021), *Datasheets for Datasets*. Sections (§), tables
 ## 1. Motivation
 
 **For what purpose was the dataset created?**
-LUCID was created to study implicit expectations of unequal treatment based on socioeconomic status (SES) in German, using plausibility as a lens. It contains everyday situations in which equal treatment is desirable, such as being invited to an apartment viewing or being drawn into a conversation at a bus stop. If the same situation is judged less plausible for one SES group than for another, this points to implicit expectations of unequal treatment.
-
-Existing work often reduces SES to poverty or income and targets English. LUCID captures SES through six dimensions and is grounded in the German context, where SES has not yet been systematically studied in NLP.
+LUCID was created to study implicit expectations of unequal treatment based on socioeconomic status (SES) in German, using plausibility as a lens. Existing work often reduces SES to poverty or income and targets English. LUCID captures SES through six dimensions and is grounded in the German context, where SES has not yet been systematically studied in NLP.
 
 **Who created the dataset?**
 Annerose Eichel, Agnieszka Falenska (Institute for Natural Language Processing, Interchange Forum for Reflecting on Intelligent Systems), and Sabine Schulte im Walde (Institute for Natural Language Processing), University of Stuttgart.
