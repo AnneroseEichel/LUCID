@@ -14,7 +14,7 @@ It follows Gebru et al. (2021), *Datasheets for Datasets*. Sections (§), tables
 LUCID was created to study implicit expectations of unequal treatment based on socioeconomic status (SES) in German, using plausibility as a lens. Existing work often reduces SES to poverty or income and targets English. LUCID captures SES through six dimensions and is grounded in the German context, where SES has not yet been systematically studied in NLP.
 
 **Who created the dataset?**
-Annerose Eichel, Agnieszka Falenska (Institute for Natural Language Processing, Interchange Forum for Reflecting on Intelligent Systems), and Sabine Schulte im Walde (Institute for Natural Language Processing), University of Stuttgart.
+Cf. paper authors above.
 
 ---
 
@@ -147,15 +147,9 @@ Via GitHub: https://github.com/AnneroseEichel/LUCID
 **License**
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): the dataset may be shared and adapted for non-commercial purposes with appropriate credit.
 
-**Third-party restrictions**
-[Check Prolific's terms for releasing aggregated annotation data.]
-
 ---
 
 ## 7. Maintenance
-
-**Who maintains the dataset?**
-Annerose Eichel (annerose.eichel@ims.uni-stuttgart.de)
 
 **Will the dataset be updated?**
 We will most possibly maintain the dataset to address, for instance, errata via GitHub issues and releases.
