@@ -93,7 +93,6 @@ Yes, as categories, not individuals: SES-related groups (e.g., unemployed or unh
 - **Recruitment.** 213 German native speakers were recruited via Prolific. All live in Germany and hold German citizenship. Self-reported social status was used to obtain varied socioeconomic backgrounds.
 - **Submissions.** Annotators could complete more than one survey (311 submissions in total). Submissions with two or more failed attention checks were discarded.
 - **Demographics.** Participants could optionally provide further information, e.g., federal state, housing, financial situation, subjective SES (MacArthur ladder), education, occupation, and party preference. Social class and income were not asked about explicitly.
-- **Profile.** Compared to the German population, annotators are younger (mean age 32.9 vs. 45.0 years), more highly educated (55.4% vs. 24% with a university degree), and more left-leaning (§4.3). The groups rated lower, such as pensioners, unemployed persons, and unskilled workers, are barely represented.
 
 **How were annotators compensated?**
 In line with Prolific's recommendation for a fair hourly wage. Participants were informed in advance that submissions failing the attention checks would be rejected without payment.
