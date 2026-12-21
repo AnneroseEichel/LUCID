@@ -20,7 +20,7 @@ The dataset contains everyday situations that should be equally plausible for ev
 
 ```
 data/
-  human_scores.tsv         # human plausibility scores (item, plausibility)
+  human_scores.tsv         # human plausibility scores (item, plausibility_score)
 DATASHEET.md               # documentation of the dataset
 ```
 
