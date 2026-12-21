@@ -98,7 +98,7 @@ Yes, as categories, not individuals: SES-related groups (e.g., unemployed or unh
 In line with Prolific's recommendation for a fair hourly wage. Participants were informed in advance that submissions failing the attention checks would be rejected without payment.
 
 **Over what timeframe was the data collected?**
-[Dates of annotation]
+Jan 2026 -- Mar 2026.
 
 **Were any ethical review processes conducted?**
 The authors' institution does not require a formal ethics review for this study. All participants gave informed consent and could stop at any time. Demographic questions were voluntary, and participants consented to their anonymous analysis and reporting.
