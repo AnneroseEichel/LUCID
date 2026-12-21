@@ -2,7 +2,7 @@
 
 LUCID is a German dataset for studying subtle discrimination based on **socioeconomic status (SES)** through **plausibility judgments** of humans and language models.
 
-> LUCID: Plausibility as a Lens for Understanding Class-based Implicit Discrimination in Human and LLM Judgments, A. Eichel, A. Faleńska, S. Schulte im Walde, *Computational Linguistics*, 2026.
+> LUCID: Plausibility as a Lens for Understanding Class-based Implicit Discrimination in Human and LLM Judgments, A. Eichel, A. Faleńska, S. Schulte im Walde, under review.
 
 ## Dataset at a glance
 
