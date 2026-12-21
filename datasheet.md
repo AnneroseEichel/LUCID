@@ -123,7 +123,7 @@ Best–worst choices were converted into scores as described above. Identical de
 ## 5. Uses
 
 **What has the dataset been used for?**
-In the paper, we employ the lens of plausibility to understand implicit discrimination based on SES-related dimensions, analyzing both human and LLM judgements.
+In the paper, we analyze the dataset through the lens plausibility to understand implicit discrimination based on SES-related dimensions, examining both human and LLM judgements.
 
 **What are recommended uses?**
 LUCID is released for **research on bias and discrimination only**, e.g., identifying where human and model judgments of SES groups differ, or building comparable resources for other languages.
